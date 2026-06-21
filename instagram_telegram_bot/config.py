@@ -1,0 +1,2 @@
+BOT_TOKEN = "PUY_YOUR_TOKEN_HERE"
+DOWNLOAD_PATH = "downloads/"
